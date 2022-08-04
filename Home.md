@@ -10,4 +10,4 @@ OligoR is divided into six interconnected modules dedicated to specific tasks:
 * HDXplotR plots HDX data from MSstackR and TimeR, and performs non-linear fitting of exchange kinetics. 
 * TitratR determines amounts of bound and unbound species in equilibrium titrations, and calculates response factors and dissociation constants by internal standardization. 
 
-
+To know more about each of these modules, click on the links above or in the right sidebar.
