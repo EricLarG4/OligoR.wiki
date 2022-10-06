@@ -1,5 +1,5 @@
 # Scope
-The aim of this module is to: 1. Import MS data (in the mzML format), 2. Combine the desired scans (either by brushing the TIC, or manually specifying scan numbers), 3. Zooming on the desired m/z range (also by brushing or text input). 4. Exporting the obtained mass spectra to either the OligoR module (as a reference point) or the MSstackR and HDXplotR as an HDX time point. It also allows the user to manually specify the mixing time of each selected spectra, or use the TIC time scale (modulo a user specified void time)
+The aim of this module is to: 1. Import MS data (in the mzML format), 2. Combine the desired scans (either by brushing the TIC, or manually specifying scan numbers), 3. Zooming on the desired m/z range (also by brushing or text input). 4. Exporting the obtained mass spectra to either the OligoR module (as a reference point) or the [MSstackR](https://github.com/EricLarG4/OligoR/wiki/MSstackR) and HDXplotR as an HDX time point. It also allows the user to manually specify the mixing time of each selected spectra, or use the TIC time scale (modulo a user specified void time)
 
 # Input
 
@@ -11,7 +11,7 @@ The sidebar contains numerous user inputs:
 * A data selection box that contains  
       > A data selection switch to select whether to select the scan range by brushing the TIC, or text input  
       > A select reference button, to send the data currently displayed in the MS spectrum window into the OligoR   tab.
-      > A select data point button, to send the data to the [MSstackR](https://github.com/EricLarG4/MSstackR/wiki/OligoRef) and [HDXplotR](https://github.com/EricLarG4/HDXplotR) tabs  
+      > A select data point button, to send the data to the [MSstackR](https://github.com/EricLarG4/OligoR/wiki/MSstackR) and [HDXplotR](https://github.com/EricLarG4/HDXplotR) tabs  
       > A species drop-down menu, to assign a species number (1 to 8) to the species currently processed. This allows to plot spectra and kinetics data per sample in the MSstackR and HDXplotR modules.  
       > A kinetics dead time text field, to correct the time assigned from the TIC time scale, if the acquisition was not initiated at the same time as the kinetics (which is usually the case)  
       > A manual time text field, to assign a time regardless of the TIC time scale. This is useful for continuous-flow experiments. It is expressed in seconds as it is more adapted to the time range of continuous flow experiments.  
