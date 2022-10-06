@@ -12,12 +12,11 @@ Define the width of data binning before summing.
 * Up to ten species can be selected for kinetics comparison. The species number are selected in the drop-down menu
 
 ## In the main window, the user can use:
-
-    * The scan range brush to combine the desired TIC region.
+* The scan range brush to combine the desired TIC region.
        * The brush window remain visible at all time which allows the user to resize and/or move it across the TIC.
         The latter is very practical to combine the same number of spectra at different time points.
         The time range of the brush is also kept constant when opening a new file (even if the TIC time range is different), facilitating the summing of the same number of scans across several experiments.
-    * The m/z range brush to zoom in the desired m/z region.
+* The m/z range brush to zoom in the desired m/z region.
       The scale can be reset by double-ckicking on the spectrum.
 ## HDX
 * In the case one uses an experimental reference press "select reference" after the peak selection. 
