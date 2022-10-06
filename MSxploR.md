@@ -16,9 +16,6 @@ The sidebar contains numerous user inputs:
       > A kinetics dead time text field, to correct the time assigned from the TIC time scale, if the acquisition was not initiated at the same time as the kinetics (which is usually the case)  
       > A manual time text field, to assign a time regardless of the TIC time scale. This is useful for continuous-flow experiments. It is expressed in seconds as it is more adapted to the time range of continuous flow experiments.  
       > A scan range and an m/z range text inputs, to accurately specify these ranges rather than selecting with a brush (see below).
-## Data selection
-* The dead time between the experiment start and the acquisition by the mass spectrometer can be specified to adjust the final kinetics data.
-* Up to ten species can be selected for kinetics comparison. The species number are selected in the drop-down menu
 
 In the main window, the user can use:
 * The scan range brush to combine the desired TIC region.  
