@@ -9,7 +9,7 @@ The sidebar contains numerous user inputs:
 * An m/z binning slider, to define the width of data binning before summing.
 * A data selection box that contains  
  A data selection switch to select whether to select the scan range by brushing the TIC, or text input  
-       A select reference button, to send the data currently displayed in the MS spectrum window into the OligoR   tab.
+      > A select reference button, to send the data currently displayed in the MS spectrum window into the OligoR   tab.
        A select data point button, to send the data to the MSstackR and HDXplotR tabs  
        A species drop-down menu, to assign a species number (1 to 8) to the species currently processed. This allows to plot spectra and kinetics data per sample in the MSstackR and HDXplotR modules.  
       A kinetics dead time text field, to correct the time assigned from the TIC time scale, if the acquisition was not initiated at the same time as the kinetics (which is usually the case)  
