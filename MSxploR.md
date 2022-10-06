@@ -6,15 +6,26 @@ Use the "Browse" button to import a mass spectrum with format .mzML or .mzXML.
 ## m/z range
 Adjusts the spectrum's m/z range between 0 and 4,000 Da
 ## m/z binning width
+Define the width of data binning before summing.
 ## Data selection
 * The dead time between the experiment start and the acquisition by the mass spectrometer can be specified to adjust the final kinetics data.
 * Up to ten species can be selected for kinetics comparison. The species number are selected in the drop-down menu
+
+## In the main window, the user can use:
+
+    * The scan range brush to combine the desired TIC region.
+       ** The brush window remain visible at all time which allows the user to resize and/or move it across the TIC.
+        ** The latter is very practical to combine the same number of spectra at different time points.
+        ** The time range of the brush is also kept constant when opening a new file (even if the TIC time range is different), facilitating the summing of the same number of scans across several experiments.
+    * The m/z range brush to zoom in the desired m/z region.
+      **  The scale can be reset by double-ckicking on the spectrum.
 ## HDX
 * In the case one uses an experimental reference press "select reference" after the peak selection. 
 * For the data analysis first write the mixing time in the "Manual time (s)" part then press "select timepoint". The peak and the corresponding timepoint are then automatically exported to the MSstackR tab.
 ## Kinetics
 Attribute the species number selected in "Data selection" to the peak selected in the "MS spectrum" window. 
 ## Titration
+
 # Output
 ## TIC
 Displays the time scale of the experiment. The window of time selection can be adjusted using the extremities of the rectangle. TIC can be exported using the download icon on top right of the tab.
