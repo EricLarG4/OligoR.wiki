@@ -1,5 +1,6 @@
 # Scope
-MSxploR allows to explore an imported mass spectrum and to select the peaks of interest. The selected peaks are here processed using different options on the left panel depending on the experiment carried (kinetics, HDX or titration)
+The aim of this module is to: 1. Import MS data (in the mzML format), 2. Combine the desired scans (either by brushing the TIC, or manually specifying scan numbers), 3. Zooming on the desired m/z range (also by brushing or text input). 4. Exporting the obtained mass spectra to either the OligoR module (as a reference point) or the MSstackR and HDXplotR as an HDX time point. It also allows the user to manually specify the mixing time of each selected spectra, or use the TIC time scale (modulo a user specified void time)
+
 # Input
 
 The sidebar contains numerous user inputs:
@@ -31,7 +32,17 @@ The sidebar contains numerous user inputs:
 Attribute the species number selected in "Data selection" to the peak selected in the "MS spectrum" window. 
 
 # Output
-## TIC
-Displays the time scale of the experiment. The window of time selection can be adjusted using the extremities of the rectangle. TIC can be exported using the download icon on top right of the tab.
-## MS Spectrum
-The sum of the mass spectra extracted from the TIC selection is displayed here. You can zoom on a specific peak by dragging the mouse and left-clicking around it. Double click to zoom out completely. The mass spectrum can be exported using the download icon on top right of the tab.
+The sidebar has two output, namely:
+
+    A progress bar for the file import (that doesn’t cover the pre-processing time however)
+    The manual time in min, because the input is in seconds but all other time variables are expressed in minutes.
+
+##    The TIC, with the x-axis expressed in units of time.
+
+    Two text fields informing on the scan and time range selected with the brush are located on the right. This can be useful to tune the selection and/or latter replicating it accurately by manual input.
+
+##  The MS spectrum, obtained from the TIC brush input.
+
+    One field informing on the selected m/z is located on the right, useful to tune or manually replicate the selection.
+
+    The MS spectrum (text input), obtained from the manual text input. It is a separate instance from the brush-input spectrum, which allows to compare them.
