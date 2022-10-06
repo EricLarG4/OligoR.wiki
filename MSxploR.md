@@ -8,7 +8,7 @@ The sidebar contains numerous user inputs:
 * A m/z range slider, to narrow the data to process. This only impacts the speed of data summing, not the pre-processing occuring upon data import. To decrease data import speeds, the m/z range must be narrowed during conversion to the ‘.ms1’ format.
 * An m/z binning slider, to define the width of data binning before summing.
 * A data selection box that contains
-      + A data selection switch to select whether to select the scan range by brushing the TIC, or text input
+      * A data selection switch to select whether to select the scan range by brushing the TIC, or text input
       + A select reference button, to send the data currently displayed in the MS spectrum window into the OligoR tab.
       + A select data point button, to send the data to the MSstackR and HDXplotR tabs
       + A species dropdown menu, to assign a species number (1 to 4) to the species currently processed. This allows to plot spectra and kinetics data per sample in the MSstackR and HDXplotR modules.
