@@ -10,7 +10,8 @@ Adjusts the spectrum's m/z range between 0 and 4,000 Da
 * The dead time between the experiment start and the acquisition by the mass spectrometer can be specified to adjust the final kinetics data.
 * Up to ten species can be selected for kinetics comparison. The species number are selected in the drop-down menu
 ## HDX
-In the case one uses an experimental reference press "select reference" after the peak selection. For the data analysis first write the mixing time in the "Manual time (s)" part then press "select timepoint". The peak and the corresponding timepoint are then automatically exported to the MSstackR tab.
+* In the case one uses an experimental reference press "select reference" after the peak selection. 
+* For the data analysis first write the mixing time in the "Manual time (s)" part then press "select timepoint". The peak and the corresponding timepoint are then automatically exported to the MSstackR tab.
 ## Kinetics
 Attribute the species number selected in "Data selection" to the peak selected in the "MS spectrum" window. 
 ## Titration
