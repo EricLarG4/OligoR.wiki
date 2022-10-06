@@ -28,8 +28,6 @@ The sidebar contains numerous user inputs:
 * The m/z range brush to zoom in the desired m/z region.
       The scale can be reset by double-ckicking on the spectrum.
 
-## Kinetics
-Attribute the species number selected in "Data selection" to the peak selected in the "MS spectrum" window. 
 
 # Output
 The sidebar has two output, namely:
