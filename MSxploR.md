@@ -10,7 +10,7 @@ The sidebar contains numerous user inputs:
 * A data selection box that contains  
       > A data selection switch to select whether to select the scan range by brushing the TIC, or text input  
       > A select reference button, to send the data currently displayed in the MS spectrum window into the OligoR   tab.
-      > A select data point button, to send the data to the MSstackR and HDXplotR tabs  
+      > A select data point button, to send the data to the [MSstackR](https://github.com/EricLarG4/MSstackR/wiki/OligoRef) and [HDXplotR](https://github.com/EricLarG4/HDXplotR tabs  
       > A species drop-down menu, to assign a species number (1 to 8) to the species currently processed. This allows to plot spectra and kinetics data per sample in the MSstackR and HDXplotR modules.  
       > A kinetics dead time text field, to correct the time assigned from the TIC time scale, if the acquisition was not initiated at the same time as the kinetics (which is usually the case)  
       > A manual time text field, to assign a time regardless of the TIC time scale. This is useful for continuous-flow experiments. It is expressed in seconds as it is more adapted to the time range of continuous flow experiments.  
