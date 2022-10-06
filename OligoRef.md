@@ -28,7 +28,7 @@ Set up the percentage of deuterium and <sup>41</sup>K isotopes in the left sideb
 It is also possible to change the number of isotopic peaks to be calculated. Note that calculating two few peaks will result in erroneous results; make sure that the resulting isotopic distribution does decrease to ~0 at larger m/z.
 
 # Output
-All results are shown in the main panel.
+All results are shown in the main panel. Figures can be exported by clicking on the download button at the top-right of a box, then selecting the .png or .pdf format button in the right sidebar. See the figure customization and export page for more details.
 
 Note that these results are valid for the analyte in the mass spectrometer (at a given charge state), and do not correspond to the solution-phase chemical formula.
 
