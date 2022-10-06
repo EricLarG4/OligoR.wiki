@@ -5,22 +5,16 @@ MSxploR allows to explore an imported mass spectrum and to select the peaks of i
 The sidebar contains numerous user inputs:
 
 * A file importer. It only accepts .mzML or .mzXML files.
-* A m/z range slider, to narrow the data to process. This only impacts the speed of data summing, not the pre-processing occuring upon data import. To decrease data import speeds, the m/z range must be narrowed during conversion to the ‘.mzML’ format.
+* A m/z range slider, to narrow the data to process. This only impacts the speed of data summing, not the pre-processing occurring upon data import. To decrease data import speeds, the m/z range must be narrowed during conversion to the ‘.mzML’ format.
 * An m/z binning slider, to define the width of data binning before summing.
 * A data selection box that contains
       * A data selection switch to select whether to select the scan range by brushing the TIC, or text input
       + A select reference button, to send the data currently displayed in the MS spectrum window into the OligoR tab.
       + A select data point button, to send the data to the MSstackR and HDXplotR tabs
-      + A species dropdown menu, to assign a species number (1 to 4) to the species currently processed. This allows to plot spectra and kinetics data per sample in the MSstackR and HDXplotR modules.
+      + A species drop-down menu, to assign a species number (1 to 8) to the species currently processed. This allows to plot spectra and kinetics data per sample in the MSstackR and HDXplotR modules.
       A kinetics dead time text field, to correct the time assigned from the TIC time scale, if the acquisition was not initiated at the same time as the kinetics (which is usually the case)
       A manual time text field, to assign a time regardless of the TIC time scale. This is useful for continuous-flow experiments. It is expressed in seconds as it is more adapted to the time range of continuous flow experiments.
       A scan range and an m/z range text inputs, to accurately specify these ranges rather than selecting with a brush (see below).
-## Import MS data
-Use the "Browse" button to import a mass spectrum with format .mzML or .mzXML.
-## m/z range
-Adjusts the spectrum's m/z range between 0 and 4,000 Da
-## m/z binning width
-Define the width of data binning before summing.
 ## Data selection
 * The dead time between the experiment start and the acquisition by the mass spectrometer can be specified to adjust the final kinetics data.
 * Up to ten species can be selected for kinetics comparison. The species number are selected in the drop-down menu
