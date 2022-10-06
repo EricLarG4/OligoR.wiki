@@ -20,7 +20,7 @@ The sidebar contains numerous user inputs:
 * The dead time between the experiment start and the acquisition by the mass spectrometer can be specified to adjust the final kinetics data.
 * Up to ten species can be selected for kinetics comparison. The species number are selected in the drop-down menu
 
-## In the main window, the user can use:
+In the main window, the user can use:
 * The scan range brush to combine the desired TIC region.  
       > The brush window remain visible at all time which allows the user to resize and/or move it across the TIC.  
       > The latter is very practical to combine the same number of spectra at different time points.  
@@ -32,14 +32,14 @@ The sidebar contains numerous user inputs:
 # Output
 The sidebar has two output, namely:
 
-    A progress bar for the file import (that doesn’t cover the pre-processing time however)
-    The manual time in min, because the input is in seconds but all other time variables are expressed in minutes.
+   * A progress bar for the file import (that doesn’t cover the pre-processing time however)
+   * The manual time in min, because the input is in seconds but all other time variables are expressed in minutes.  
 
-##    The TIC, with the x-axis expressed in units of time.
+> The TIC, with the x-axis expressed in units of time.
 
-    Two text fields informing on the scan and time range selected with the brush are located on the right. This can be useful to tune the selection and/or latter replicating it accurately by manual input.
+    Two text fields informing on the scan and time range selected with the brush are located on the right. This can be useful to tune the selection and/or latter replicating it accurately by manual input.  
 
-##  The MS spectrum, obtained from the TIC brush input.
+> The MS spectrum, obtained from the TIC brush input.
 
     One field informing on the selected m/z is located on the right, useful to tune or manually replicate the selection.
 
