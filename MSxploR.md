@@ -49,11 +49,11 @@ In the main window, the user can combine spectra in the _TIC_ box. The scan rang
 The species of interest is selected in the _MS spectrum_ box by brushing the corresponding _m/z_ range. The scale can be reset by double-ckicking on the spectrum.
 
 ### Figure theming
-See the figure customization and export page.
+See the [figure customization and export page](https://github.com/EricLarG4/OligoR/wiki/Figure-customization-and-export).
 
 # Output
 
-All results are shown in the main panel. Figures can be exported by clicking on the download button at the top-right of a box, then selecting the .png or .pdf format button in the right sidebar. See the figure customization and export page for more details.
+All results are shown in the main panel. Figures can be exported by clicking on the download button at the top-right of a box, then selecting the .png or .pdf format button in the right sidebar. See the [figure customization and export page](https://github.com/EricLarG4/OligoR/wiki/Figure-customization-and-export) for more details.
 
 ## TIC
 
