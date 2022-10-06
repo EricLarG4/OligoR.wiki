@@ -1,5 +1,5 @@
 # Scope
-This tab allows to select the peaks of interest of an imported mass spectrum. The selected peaks are here processed using different options on the left panel depending on the experiment carried (kinetics, HDX or titration)
+MSxploR allows to explore an imported mass spectrum and to select the peaks of interest. The selected peaks are here processed using different options on the left panel depending on the experiment carried (kinetics, HDX or titration)
 # Input
 ## Import MS data
 Use the "Browse" button to import a mass spectrum with format .mzML or .mzXML.
