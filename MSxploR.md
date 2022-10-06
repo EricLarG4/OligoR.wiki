@@ -8,13 +8,13 @@ The sidebar contains numerous user inputs:
 * A m/z range slider, to narrow the data to process. This only impacts the speed of data summing, not the pre-processing occuring upon data import. To decrease data import speeds, the m/z range must be narrowed during conversion to the ‘.ms1’ format.
 * An m/z binning slider, to define the width of data binning before summing.
 * A data selection box that contains
-        ** A data selection switch to select whether to select the scan range by brushing the TIC, or text input
-        A select reference button, to send the data currently displayed in the MS spectrum window into the OligoR tab.
-        A select data point button, to send the data to the MSstackR and HDXplotR tabs
-        A species dropdown menu, to assign a species number (1 to 4) to the species currently processed. This allows to plot spectra and kinetics data per sample in the MSstackR and HDXplotR modules.
-        A kinetics dead time text field, to correct the time assigned from the TIC time scale, if the acquisition was not initiated at the same time as the kinetics (which is usually the case)
-        A manual time text field, to assign a time regardless of the TIC time scale. This is useful for continuous-flow experiments. It is expressed in seconds as it is more adapted to the time range of continuous flow experiments.
-        A scan range and an m/z range text inputs, to accurately specify these ranges rather than selecting with a brush (see below).
+        > A data selection switch to select whether to select the scan range by brushing the TIC, or text input
+        > A select reference button, to send the data currently displayed in the MS spectrum window into the OligoR tab.
+        > A select data point button, to send the data to the MSstackR and HDXplotR tabs
+        > A species dropdown menu, to assign a species number (1 to 4) to the species currently processed. This allows to plot spectra and kinetics data per sample in the MSstackR and HDXplotR modules.
+        > A kinetics dead time text field, to correct the time assigned from the TIC time scale, if the acquisition was not initiated at the same time as the kinetics (which is usually the case)
+        > A manual time text field, to assign a time regardless of the TIC time scale. This is useful for continuous-flow experiments. It is expressed in seconds as it is more adapted to the time range of continuous flow experiments.
+        > A scan range and an m/z range text inputs, to accurately specify these ranges rather than selecting with a brush (see below).
 ## Import MS data
 Use the "Browse" button to import a mass spectrum with format .mzML or .mzXML.
 ## m/z range
@@ -27,11 +27,11 @@ Define the width of data binning before summing.
 
 ## In the main window, the user can use:
 * The scan range brush to combine the desired TIC region.
-       * The brush window remain visible at all time which allows the user to resize and/or move it across the TIC.
-        The latter is very practical to combine the same number of spectra at different time points.
-        The time range of the brush is also kept constant when opening a new file (even if the TIC time range is different), facilitating the summing of the same number of scans across several experiments.
+       > The brush window remain visible at all time which allows the user to resize and/or move it across the TIC.
+        > The latter is very practical to combine the same number of spectra at different time points.
+        > The time range of the brush is also kept constant when opening a new file (even if the TIC time range is different), facilitating the summing of the same number of scans across several experiments.
 * The m/z range brush to zoom in the desired m/z region.
-      The scale can be reset by double-ckicking on the spectrum.
+      > The scale can be reset by double-ckicking on the spectrum.
 ## HDX
 * In the case one uses an experimental reference press "select reference" after the peak selection. 
 * For the data analysis first write the mixing time in the "Manual time (s)" part then press "select timepoint". The peak and the corresponding timepoint are then automatically exported to the MSstackR tab.
