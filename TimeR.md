@@ -1,1 +1,3 @@
-...
+# Principle
+# User input
+# Output
