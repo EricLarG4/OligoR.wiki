@@ -2,13 +2,11 @@
 The HDXplotR tab is used to plot the centroids as a function of time, convert said centroids to number of unexchanged sites NUS using the deuterium content, charge, and reference centroid m/z, and plot the results. Non-linear fitting of the results can also be achieved.
 # Principle
 Centroid masses (<i>m/z</i>)<sub>t</sub> are extracted from the selected spectra by calculating the average isotopic mass mi weighted by the abudance a<sub>i</sub>:  
-	(m/z)<sub>t</sub> = <mfrac><mrow>∑<sub>i</sub>m<sub>i</sub>a<sub>i</sub></mrow> <mrow> ∑<sub>i</sub>a<sub>i</sub></mrow></mfrac>
-
-<span class="math">
+	(m/z)<sub>t</sub> = <span class="math">
   <span class="frac">
-    <span class="num">∑<sub>i</sub>m<sub>i</sub>a<sub>i</sub></span>
+    <span class="num">∑<sub>i</sub> m<sub>i</sub>a<sub>i</sub></span>
     <span class="fracbar">/</span>
-    <span class="den">∑<sub>i</sub>a<sub>i</span>
+    <span class="den">∑<sub>i </sub>a<sub>i</span>
 </span>
 
 The NUS is defined as the measured mass shift between the sample centroid mass (m/z)t at a time t calculated abovce and that of the fully-exchanged reference centroid (m/z) (user supplied, can be determined in OligoR), converted to mass units by multiplying by |z| (user-supplied), and divided by the apparent isotopic mass shift for a single site (ms):
