@@ -1,7 +1,7 @@
 # Purpose
 The HDXplotR tab is used to plot the centroids as a function of time, convert said centroids to number of unexchanged sites NUS using the deuterium content, charge, and reference centroid m/z, and plot the results. Non-linear fitting of the results can also be achieved.
 # Principle
-Centroid masses (m/z)t are extracted from the selected spectra by calculating the average isotopic mass mi weighted by the abudance ai:
+Centroid masses (m/z)<sub>t</sub> are extracted from the selected spectra by calculating the average isotopic mass mi weighted by the abudance ai:
 
 \((m/z)_t = \frac {\sum_i{m_ia_i}}{\sum_i{a_i}}\)
 
