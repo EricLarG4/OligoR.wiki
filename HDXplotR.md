@@ -12,11 +12,11 @@ The NUS is defined as the measured mass shift between the sample centroid mass (
 ## User input
 In the sidebar, the user can input:  
 
-    The choice of timescale (manual or TIC)  
-    The deuterium content pre- and post-exchange  
-    The m/z of the fully-exchanged reference  
-    The charge of the analyte (the reference and the kinetics data must have the same charge)  
-    Non-linear fitting parameter initial values, for a double exponential decay  
+    1. The choice of timescale (manual or TIC)  
+    1. The deuterium content pre- and post-exchange  
+    1. The m/z of the fully-exchanged reference  
+    1. The charge of the analyte (the reference and the kinetics data must have the same charge)  
+    1. Non-linear fitting parameter initial values, for a double exponential decay  
 
 In the main window, the user can select the data points to be converted to NUS by clicking on the corresponding table lines, or simply tick the select all box, from the data table (see output).
 ## Output
