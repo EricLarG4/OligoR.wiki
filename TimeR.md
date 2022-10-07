@@ -5,9 +5,9 @@ TimeR filters and plots time-dependent data, from RT-HDX experiments or conventi
 # User input
 ## Sidebar
 ### Import kinetics data
-The data stored in MSstackR are automatically imported. After processing kinetics data can be saved in .xlsx format and re imported using the browse button.
+The data selected in MSxploR are automatically imported. After processing, kinetics data can be saved in .xlsx format and re imported using the browse button.
 ### Data processing
-The time range can be selected in this area
+The time range to display can be narrowed in this area
 ### Standardization
 Three options are available for the y axis of the kinetics plot : 
  * Raw intensities
