@@ -12,11 +12,11 @@ The NUS is defined as the measured mass shift between the sample centroid mass (
 ## User input
 In the sidebar, the user can input:  
 
-The choice of timescale (manual or TIC)  
-The deuterium content pre- and post-exchange  
-The m/z of the fully-exchanged reference  
-The charge of the analyte (the reference and the kinetics data must have the same charge)  
-Non-linear fitting parameter initial values, for a double exponential decay  
+ 1. The choice of timescale (manual or TIC)  
+ 2. The deuterium content pre- and post-exchange  
+ 3. The m/z of the fully-exchanged reference  
+ 4. The charge of the analyte (the reference and the kinetics data must have the same charge)  
+ 5. Non-linear fitting parameter initial values, for a double exponential decay  
 
 In the main window, the user can select the data points to be converted to NUS by clicking on the corresponding table lines, or simply tick the select all box, from the data table (see output).
 ## Output
@@ -28,6 +28,6 @@ The output is composed of two plots and on table:
  2. The data table that presents the centroid and NUS values for each data point, alongside the time (for all timescales), the species number, the reference centroid and charge used in the NUS calculation, and the selected timescale (hidden by default)
     * The user-selected lines are colored in orange
     * The table is sortable, searchable and exportable in the clipboard or csv/Excel files
- 3. The NUS exchange plot, which is the same as the raw plot, except for the y-axis that is now NUS values
+ 3. The <i>NUS</i> exchange plot, which is the same as the raw plot, except for the y-axis that is now NUS values
     * Species are colored differently
     * Non-linear fitting is also displayed there
