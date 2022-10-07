@@ -7,7 +7,7 @@ Centroid masses (<i>m/z</i>)<sub>t</sub> are extracted from the selected spectra
 <span class="math">
   <span class="frac">
     <span class="num">∑<sub>i</sub>m<sub>i</sub>a<sub>i</sub></span>
-    <span class="fracbar"></span>
+    <span class="fracbar">/</span>
     <span class="den">∑<sub>i</sub>a<sub>i</span>
 </span>
 
