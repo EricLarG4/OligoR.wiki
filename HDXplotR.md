@@ -5,8 +5,8 @@ Centroid masses (<i>m/z</i>)<sub>t</sub> are extracted from the selected spectra
 	$$\(m/z)_t = \frac {\sum_i{m_ia_i}}{\sum_i{a_i}}\$$
 
 The NUS is defined as the measured mass shift between the sample centroid mass (m/z)t at a time t calculated abovce and that of the fully-exchanged reference centroid (m/z) (user supplied, can be determined in OligoR), converted to mass units by multiplying by |z| (user-supplied), and divided by the apparent isotopic mass shift for a single site (ms):  
-	$$\(m/z)_t = \frac {\sum_i{m_ia_i}}{\sum_i{a_i}}\$$
-$\(NUS_t = \frac{[(m/z)_t-(m/z)_\infty ]|z|}{\Delta m_s}\)$
+	$\(NUS_t = \frac{[(m/z)_t-(m/z)_\infty ]|z|}{\Delta m_s}\)$
+
 
 # Features
 ## User input
