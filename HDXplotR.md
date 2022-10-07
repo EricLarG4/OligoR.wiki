@@ -22,12 +22,12 @@ In the main window, the user can select the data points to be converted to NUS b
 ## Output
 The output is composed of two plots and on table:
 
-    The raw exchange plot displays the centroid values as a function of time
-        The time axis depends on the selected timescale (manual or TIC)
-        All species are displayed in the same color (gray by default)
-    The data table that presents the centroid and NUS values for each data point, alongside the time (for all timescales), the species number, the reference centroid and charge used in the NUS calculation, and the selected timescale (hidden by default)
-        The user-selected lines are colored in orange
-        The table is sortable, searchable and exportable in the clipboard or csv/Excel files
+   + The raw exchange plot displays the centroid values as a function of time
+    + *    The time axis depends on the selected timescale (manual or TIC)
+       + * All species are displayed in the same color (gray by default)
+    + *The data table that presents the centroid and NUS values for each data point, alongside the time (for all timescales), the species number, the reference centroid and charge used in the NUS calculation, and the selected timescale (hidden by default)
+       + * The user-selected lines are colored in orange
+        + *The table is sortable, searchable and exportable in the clipboard or csv/Excel files
     The NUS exchange plot, which is the same as the raw plot, except for the y-axis that is now NUS values
-        Species are colored differently
-        Non-linear fitting is also displayed there
+      + *  Species are colored differently
+        + * Non-linear fitting is also displayed there
