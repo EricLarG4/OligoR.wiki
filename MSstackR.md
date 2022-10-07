@@ -1,5 +1,5 @@
 # Purpose
-The MSstackR module is used to create a figure from the spectra selected in the MSxploR tab, stacked by exchanging time and species
+The MSstackR module is used to create a figure from the spectra selected in the [MSxploR](https://github.com/EricLarG4/OligoR/wiki/MSxploR) tab, stacked by exchanging time and species
 
 # User input
 
