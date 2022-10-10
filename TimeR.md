@@ -9,7 +9,7 @@ The data selected in MSxploR are automatically imported. After processing, kinet
 ### Data processing
 The time range to display can be narrowed in this area
 ### Standardization
-Three options are available for the y axis of the kinetics plot : 
+Three options are available for the y axis of the kinetics plot: 
  * Raw intensities
  * Corrected intensities
  * Centroid masses
