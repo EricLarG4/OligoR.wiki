@@ -1,6 +1,10 @@
 Welcome to the OligoR wiki!
 
-# Architecture
+# Installation
+
+See the [installation instructions here](https://ericlarg4.github.io/OligoR/)
+
+# Use
 
 OligoR is divided into six interconnected modules dedicated to specific tasks:
 * [OligoRef](https://github.com/EricLarG4/OligoR/wiki/OligoRef) computes the theoretical masses and isotopic distributions of an analyte
