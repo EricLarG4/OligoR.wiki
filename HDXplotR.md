@@ -4,7 +4,7 @@ The HDXplotR tab is used to plot the centroids as a function of time, convert sa
 Centroid masses (<i>m/z</i>)<sub>t</sub> are extracted from the selected spectra by calculating the average isotopic mass m<sub>i</sub> weighted by the abudance a<sub>i</sub>:  
 	$$\(m/z)_t = \frac {\sum_i{m_ia_i}}{\sum_i{a_i}}\$$
 
-The <i>NUS</i> is defined as the measured mass shift between the sample centroid mass $\(m/z)_t\$ at a time t calculated abovce and that of the fully-exchanged reference centroid $(m/z)_∞$ (user supplied, can be determined in OligoR), converted to mass units by multiplying by |z| (user-supplied), and divided by the apparent isotopic mass shift for a single site $m_s$:  
+The <i>NUS</i> is defined as the measured mass shift between the sample centroid mass $\(m/z)_t\$ at a time t calculated above and that of the fully-exchanged reference centroid $(m/z)_∞$ (user supplied, can be determined in [OligoRef](https://github.com/EricLarG4/OligoR/wiki/OligoRef), converted to mass units by multiplying by |z| (user-supplied), and divided by the apparent isotopic mass shift for a single site $m_s$:  
 $$\ NUS_t = \frac {[(m/z)_t-(m/z)_∞]}{\Delta m_s}|z|\$$
 
 
